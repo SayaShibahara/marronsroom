@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>マロンのへや</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <p class="decoration-line">✧°+ﾟ｡⋆✧°+ﾟ｡⋆✧°+ﾟ｡⋆✧°+ﾟ｡⋆✧°+ﾟ｡⋆✧</p>
+      <h1>
+        <img class="title-icon" src="images/heart-pink.webp" alt="">
+        <img class="title-icon" src="images/ribbon-pink.webp" alt="">
+        マロンのへや
+        <img class="title-icon" src="images/ribbon-pink.webp" alt="">
+        <img class="title-icon" src="images/heart-pink.webp" alt="">
+      </h1>
+    </header>
+
+    <main>
+      <div class="thanks-message welcome-message">
+        <img class="thanks" src="images/thankyou2.webp" alt="">
+        <p>あそびにきてくれてありがとう♪</p>
+      </div>
+
+      <div class="photo-area">
+        <img class="photo-deco deco-heart-1" src="images/mini-heart.webp" alt="">
+        <img class="photo-deco deco-heart-2" src="images/mini-heart.webp" alt="">
+        <img class="photo-deco deco-heart-3" src="images/mini-heart.webp" alt="">
+        <img class="photo-deco deco-star-1" src="images/mini-kirakira.webp" alt="">
+        <img class="photo-deco deco-star-2" src="images/mini-kirakira.webp" alt="">
+        <img class="photo-deco deco-star-3" src="images/mini-kirakira.webp" alt="">
+        <img class="marron-photo" src="images/marron.png" alt="マロンの写真">
+      </div>
+
+      <p class="decoration-line">✧°+ﾟ｡⋆✧°+ﾟ｡⋆✧°+ﾟ｡⋆✧°+ﾟ｡⋆✧°+ﾟ｡⋆✧</p>
+
+      <section class="box">
+        <h2><img class="paw-icon" src="images/paw.webp" alt=""> メニュー <img class="paw-icon" src="images/paw.webp" alt=""></h2>
+        <ul class="menu-list">
+          <li><a href="profile.html"><span>&gt;&gt;</span> <img class="menu-icon" src="images/profile.webp" alt=""> プロフィール</a></li>
+          <li><a href="diary.html"><span>&gt;&gt;</span> <img class="menu-icon" src="images/diary.webp" alt=""> 日記</a></li>
+          <li><a href="photo.html"><span>&gt;&gt;</span> <img class="menu-icon" src="images/photo.webp" alt=""> 写真</a></li>
+          <li><a href="bbs.html"><span>&gt;&gt;</span> <img class="menu-icon" src="images/bbc.webp" alt=""> 掲示板</a></li>
+          <li><a href="mail.html"><span>&gt;&gt;</span> <img class="menu-icon" src="images/mail.webp" alt=""> メール</a></li>
+        </ul>
+      </section>
+
+      <section class="box news">
+        <h2><img class="paw-icon" src="images/paw-pink.webp" alt=""> 更新履歴 <img class="paw-icon" src="images/paw-pink.webp" alt=""></h2>
+        <p>2023/03/27 <a href="diary.html">日記</a>更新 <span>NEW!</span></p>
+        <p>2022/12/01 <a href="diary.html">日記</a>更新</p>
+        <p>2022/03/30 <a href="photo.html">写真</a>更新</p>
+      </section>
+
+      <div class="thanks-area">
+        <div class="thanks-message">
+          <img class="thanks" src="images/thankyou2.webp" alt="">
+          <p>♡ またきてね ♡</p>
+        </div>
+        <img class="dog" src="images/ヨーキー正面.webp" alt="小さなヨーキー">
+      </div>
+
+      <p class="decoration-line">✧°+ﾟ｡⋆✧°+ﾟ｡⋆✧°+ﾟ｡⋆✧°+ﾟ｡⋆✧°+ﾟ｡⋆✧</p>
+    </main>
+
+    <footer class="footer">
+      <p>✧ THANK YOU FOR VISITING!! ✧</p>
+      <p>© マロンのへや</p>
+      <p>since 2026.06.30</p>
+      <p class="clock" id="clock">12:34:56</p>
+    </footer>
+  </div>
+
+  <script>
+    function showTime() {
+      const now = new Date();
+      const hour = String(now.getHours()).padStart(2, "0");
+      const minute = String(now.getMinutes()).padStart(2, "0");
+      const second = String(now.getSeconds()).padStart(2, "0");
+
+      document.getElementById("clock").textContent = hour + ":" + minute + ":" + second;
+    }
+
+    showTime();
+    setInterval(showTime, 1000);
+  </script>
+</body>
+</html>
